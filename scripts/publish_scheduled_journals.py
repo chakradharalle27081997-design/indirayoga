@@ -88,7 +88,7 @@ def main():
         lastmod = now.date().isoformat()
         sitemap = sitemap.replace(
             sitemap_marker,
-            f"<url><loc>{url}</loc><lastmod>{lastmod}</lastmod></url>\\n{sitemap_marker}",
+            f"<url><loc>{url}</loc><lastmod>{lastmod}</lastmod></url>\n{sitemap_marker}",
             1
         )
         destination.parent.mkdir(parents=True, exist_ok=True)
@@ -98,7 +98,7 @@ def main():
 
     BLOG_INDEX.write_text(index, encoding="utf-8")
     SITEMAP.write_text(sitemap, encoding="utf-8")
-    MANIFEST.write_text(json.dumps(pending, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
+    MANIFEST.write_text(json.dumps(pending, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"Published {len(published)} journal(s); {len(pending)} remain queued.")
 
 if __name__ == "__main__":
