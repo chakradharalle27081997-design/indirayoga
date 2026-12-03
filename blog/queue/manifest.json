@@ -1,1 +1,22 @@
-[]
+[
+  {
+    "slug": "sustainable-morning-yoga-routine.html",
+    "file": "blog/queue/sustainable-morning-yoga-routine.html",
+    "title": "Building a Sustainable Morning Yoga Routine",
+    "category": "Daily practice",
+    "excerpt": "A calm, repeatable morning sequence can help you begin the day with intention. Start small, choose movements that suit you and build consistency gradually.",
+    "image": "/images/blog/hatha-yoga.webp",
+    "alt": "A calm Hatha yoga practice in a bright, peaceful space",
+    "publish_at": "2026-12-04T09:00:00+05:30"
+  },
+  {
+    "slug": "pranayama-for-beginners-guide.html",
+    "file": "blog/queue/pranayama-for-beginners-guide.html",
+    "title": "Pranayama for Beginners: A Practical Guide",
+    "category": "Pranayama",
+    "excerpt": "Explore what pranayama means, how to prepare for practice and a few gentle ways to begin with awareness rather than effort.",
+    "image": "/images/blog/pranayama.webp",
+    "alt": "A peaceful seated pranayama breathing practice",
+    "publish_at": "2026-12-08T09:00:00+05:30"
+  }
+]
