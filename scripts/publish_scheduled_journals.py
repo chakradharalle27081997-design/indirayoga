@@ -18,6 +18,35 @@ def fail(message):
     print(f"ERROR: {message}", file=sys.stderr)
     raise SystemExit(1)
 
+def write_preview_index(entries):
+    """Create a browsable page for all journals still waiting in the queue."""
+    cards = []
+    for entry in sorted(entries, key=lambda x: x.get("publish_at", "")):
+        slug = html.escape(entry.get("slug", ""), quote=True)
+        title = html.escape(entry.get("title", "Untitled"))
+        category = html.escape(entry.get("category", "Journal"))
+        excerpt = html.escape(entry.get("excerpt", ""))
+        publish_at = html.escape(entry.get("publish_at", ""))
+        preview_url = f"/blog/queue/{slug}"
+        cards.append(
+            f'<article class="card"><p class="meta">{category} · Scheduled: {publish_at}</p>'
+            f'<h2>{title}</h2><p>{excerpt}</p>'
+            f'<a href="{preview_url}" target="_blank" rel="noopener">Preview journal ↗</a></article>'
+        )
+    cards_html = "\\n".join(cards) or '<p>No journals are currently queued.</p>'
+    page = """<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>NaviraYoga | Journal Preview Queue</title>
+<style>
+:root{color-scheme:light}*{box-sizing:border-box}body{margin:0;background:#f5f3ec;color:#283b32;font:16px/1.6 system-ui,-apple-system,Segoe UI,sans-serif}
+header{padding:42px 20px;background:#e6ebe2;text-align:center}header p{margin:8px 0;color:#64766b}
+main{max-width:900px;margin:32px auto;padding:0 18px}.card{background:#fff;border:1px solid #e1e5dc;border-radius:14px;padding:22px;margin:0 0 16px}
+.meta{font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:#718174}h1{font-size:30px;margin:0}h2{font-size:20px;margin:8px 0}a{color:#496b56;font-weight:650}
+footer{text-align:center;padding:28px;color:#718174;font-size:13px}
+</style></head><body><header><h1>NaviraYoga Journal Previews</h1><p>Review each draft before its scheduled publication.</p></header>
+<main>__CARDS__</main><footer>Private working link · Drafts are not listed in the public journal index.</footer></body></html>"""
+    (QUEUE / "index.html").write_text(page.replace("__CARDS__", cards_html), encoding="utf-8")
+
 def main():
     if not MANIFEST.exists():
         print("No journal queue manifest found; nothing to publish.")
@@ -41,6 +70,7 @@ def main():
             fail(f"Invalid queue entry {entry!r}: {exc}")
 
     if not due:
+        write_preview_index(entries)
         print("No approved journals are due. Queue unchanged.")
         return
 
