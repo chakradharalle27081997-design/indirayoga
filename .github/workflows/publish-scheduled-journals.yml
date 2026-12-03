@@ -36,3 +36,22 @@ jobs:
           git add blog
           git commit -m "Publish scheduled NaviraYoga journals"
           git push
+
+      - name: Add queued journal preview links to run summary
+        if: always()
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          manifest = Path("blog/queue/manifest.json")
+          entries = json.loads(manifest.read_text()) if manifest.exists() else []
+          with open(__import__("os").environ["GITHUB_STEP_SUMMARY"], "a") as summary:
+              summary.write("## NaviraYoga journal preview queue\\n\\n")
+              if not entries:
+                  summary.write("No journals are currently queued.\\n")
+              for entry in sorted(entries, key=lambda item: item.get("publish_at", "")):
+                  slug = entry["slug"]
+                  title = entry["title"]
+                  url = "https://www.navirayoga.in/blog/queue/" + slug
+                  summary.write(f'- [{title}]({url}) — {entry["publish_at"]}\\n')
+          PY
