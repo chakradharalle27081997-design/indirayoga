@@ -28,5 +28,174 @@
     "image": "/images/blog/yoga-at-home.webp",
     "alt": "A simple, welcoming yoga practice space at home",
     "publish_at": "2026-12-03T20:30:00+05:30"
+  },
+  {
+    "slug": "yoga-for-beginners-first-week.html",
+    "file": "blog/queue/yoga-for-beginners-first-week.html",
+    "title": "Your First Week of Yoga: A Simple Beginner Plan",
+    "category": "Yoga for beginners",
+    "excerpt": "A realistic seven-day introduction to yoga, with gentle sessions, rest days and practical ways to begin without pressure.",
+    "image": "/images/blog/hatha-yoga.webp",
+    "alt": "Your First Week of Yoga: A Simple Beginner Plan",
+    "publish_at": "2026-12-11T09:00:00+05:30"
+  },
+  {
+    "slug": "breath-with-movement-yoga.html",
+    "file": "blog/queue/breath-with-movement-yoga.html",
+    "title": "How to Coordinate Breath With Movement in Yoga",
+    "category": "Yoga practice",
+    "excerpt": "Learn a gentle approach to coordinating natural breathing with movement, including common beginner questions and when to pause.",
+    "image": "/images/blog/pranayama.webp",
+    "alt": "How to Coordinate Breath With Movement in Yoga",
+    "publish_at": "2026-12-15T09:00:00+05:30"
+  },
+  {
+    "slug": "chair-yoga-at-work.html",
+    "file": "blog/queue/chair-yoga-at-work.html",
+    "title": "Chair Yoga at Work: Gentle Movement Breaks for Desk Days",
+    "category": "Lifestyle & movement",
+    "excerpt": "Explore simple chair-based movement breaks for desk days, with practical setup and safety tips for office workers.",
+    "image": "/images/blog/yoga-for-it-professionals.webp",
+    "alt": "Chair Yoga at Work: Gentle Movement Breaks for Desk Days",
+    "publish_at": "2026-12-18T09:00:00+05:30"
+  },
+  {
+    "slug": "choosing-yoga-mat.html",
+    "file": "blog/queue/choosing-yoga-mat.html",
+    "title": "Choosing a Yoga Mat: Grip, Thickness and What Beginners Need",
+    "category": "Yoga essentials",
+    "excerpt": "A practical beginner guide to choosing a yoga mat based on grip, stability, comfort, cleaning and your style of practice.",
+    "image": "/images/blog/yoga-at-home.webp",
+    "alt": "Choosing a Yoga Mat: Grip, Thickness and What Beginners Need",
+    "publish_at": "2026-12-22T09:00:00+05:30"
+  },
+  {
+    "slug": "yoga-posture-awareness.html",
+    "file": "blog/queue/yoga-posture-awareness.html",
+    "title": "Yoga and Posture: Building Awareness Without Forcing Alignment",
+    "category": "Movement education",
+    "excerpt": "Understand how yoga can build posture awareness through comfortable movement, strength and balance without chasing a rigid ideal.",
+    "image": "/images/blog/hatha-yoga.webp",
+    "alt": "Yoga and Posture: Building Awareness Without Forcing Alignment",
+    "publish_at": "2026-12-25T09:00:00+05:30"
+  },
+  {
+    "slug": "gentle-yoga-older-adults.html",
+    "file": "blog/queue/gentle-yoga-older-adults.html",
+    "title": "Gentle Yoga for Older Adults: A Safe, Supported Starting Point",
+    "category": "Gentle yoga",
+    "excerpt": "An accessible overview of supported yoga options for older adults, with emphasis on balance, comfort, modifications and professional guidance.",
+    "image": "/images/blog/hatha-yoga.webp",
+    "alt": "Gentle Yoga for Older Adults: A Safe, Supported Starting Point",
+    "publish_at": "2026-12-29T09:00:00+05:30"
+  },
+  {
+    "slug": "why-yoga-rest-days-matter.html",
+    "file": "blog/queue/why-yoga-rest-days-matter.html",
+    "title": "Why Rest Days Matter in a Consistent Yoga Routine",
+    "category": "Practice habits",
+    "excerpt": "Learn why rest and lighter days belong in a sustainable yoga routine, and how to recognize when to reduce intensity.",
+    "image": "/images/blog/balanced-yoga-fitness-routine.webp",
+    "alt": "Why Rest Days Matter in a Consistent Yoga Routine",
+    "publish_at": "2027-01-01T09:00:00+05:30"
+  },
+  {
+    "slug": "first-live-online-yoga-class.html",
+    "file": "blog/queue/first-live-online-yoga-class.html",
+    "title": "How to Prepare for Your First Live Online Yoga Class",
+    "category": "Online yoga",
+    "excerpt": "A practical checklist for joining a live online yoga class, setting up your space, checking technology and communicating your needs.",
+    "image": "/images/blog/live-vs-recorded-yoga.webp",
+    "alt": "How to Prepare for Your First Live Online Yoga Class",
+    "publish_at": "2027-01-05T09:00:00+05:30"
+  },
+  {
+    "slug": "yoga-while-travelling.html",
+    "file": "blog/queue/yoga-while-travelling.html",
+    "title": "Yoga While Travelling: A Simple Routine for Busy Days Away",
+    "category": "Daily practice",
+    "excerpt": "Keep movement simple while travelling with gentle mobility ideas that need little space and no elaborate equipment.",
+    "image": "/images/blog/yoga-at-home.webp",
+    "alt": "Yoga While Travelling: A Simple Routine for Busy Days Away",
+    "publish_at": "2027-01-08T09:00:00+05:30"
+  },
+  {
+    "slug": "yoga-and-walking.html",
+    "file": "blog/queue/yoga-and-walking.html",
+    "title": "Yoga and Walking: A Simple Combination for Everyday Fitness",
+    "category": "Balanced movement",
+    "excerpt": "See how gentle yoga and regular walking can complement each other in a balanced, adaptable movement routine.",
+    "image": "/images/blog/balanced-yoga-fitness-routine.webp",
+    "alt": "Yoga and Walking: A Simple Combination for Everyday Fitness",
+    "publish_at": "2027-01-12T09:00:00+05:30"
+  },
+  {
+    "slug": "inside-a-hatha-yoga-class.html",
+    "file": "blog/queue/inside-a-hatha-yoga-class.html",
+    "title": "What Happens in a Hatha Yoga Class? A Beginner’s Walkthrough",
+    "category": "Hatha yoga",
+    "excerpt": "Understand the typical elements of a beginner-friendly Hatha yoga class, from settling and warm-up to postures and relaxation.",
+    "image": "/images/blog/hatha-yoga.webp",
+    "alt": "What Happens in a Hatha Yoga Class? A Beginner’s Walkthrough",
+    "publish_at": "2027-01-15T09:00:00+05:30"
+  },
+  {
+    "slug": "beginner-yoga-balance.html",
+    "file": "blog/queue/beginner-yoga-balance.html",
+    "title": "Balance in Yoga: Beginner-Friendly Ways to Build Confidence",
+    "category": "Yoga skills",
+    "excerpt": "Explore balance practice through stable foundations, support options and gradual progression rather than difficult poses.",
+    "image": "/images/blog/hatha-yoga.webp",
+    "alt": "Balance in Yoga: Beginner-Friendly Ways to Build Confidence",
+    "publish_at": "2027-01-19T09:00:00+05:30"
+  },
+  {
+    "slug": "evening-yoga-wind-down.html",
+    "file": "blog/queue/evening-yoga-wind-down.html",
+    "title": "A Gentle Evening Yoga Wind-Down After a Busy Day",
+    "category": "Evening practice",
+    "excerpt": "A calm evening routine built around gentle movement, comfortable breathing and realistic transitions toward rest.",
+    "image": "/images/blog/morning-vs-evening-yoga.webp",
+    "alt": "A Gentle Evening Yoga Wind-Down After a Busy Day",
+    "publish_at": "2027-01-22T09:00:00+05:30"
+  },
+  {
+    "slug": "flexible-yoga-habit.html",
+    "file": "blog/queue/flexible-yoga-habit.html",
+    "title": "How to Make Yoga a Habit When Your Schedule Keeps Changing",
+    "category": "Lifestyle & discipline",
+    "excerpt": "A flexible approach to maintaining a yoga habit through changing work hours, family commitments and busy weeks.",
+    "image": "/images/blog/yoga-busy-work-schedule.webp",
+    "alt": "How to Make Yoga a Habit When Your Schedule Keeps Changing",
+    "publish_at": "2027-01-26T09:00:00+05:30"
+  },
+  {
+    "slug": "natural-breath-before-pranayama.html",
+    "file": "blog/queue/natural-breath-before-pranayama.html",
+    "title": "Natural Breathing Before Pranayama: A Beginner’s Starting Point",
+    "category": "Pranayama",
+    "excerpt": "Understand why observing natural breathing is a useful first step before exploring structured pranayama techniques.",
+    "image": "/images/blog/pranayama.webp",
+    "alt": "Natural Breathing Before Pranayama: A Beginner’s Starting Point",
+    "publish_at": "2027-01-29T09:00:00+05:30"
+  },
+  {
+    "slug": "yoga-small-home-space.html",
+    "file": "blog/queue/yoga-small-home-space.html",
+    "title": "How to Practise Yoga in a Small Home: Space-Saving Setup Tips",
+    "category": "Yoga at home",
+    "excerpt": "Set up a safe, welcoming yoga corner in a small home using practical storage and space-planning ideas.",
+    "image": "/images/blog/yoga-at-home.webp",
+    "alt": "How to Practise Yoga in a Small Home: Space-Saving Setup Tips",
+    "publish_at": "2027-02-02T09:00:00+05:30"
+  },
+  {
+    "slug": "notice-yoga-progress.html",
+    "file": "blog/queue/notice-yoga-progress.html",
+    "title": "How to Notice Progress in Yoga Without Comparing Yourself",
+    "category": "Mindful practice",
+    "excerpt": "Learn meaningful ways to reflect on yoga progress beyond flexibility, advanced poses or social-media comparisons.",
+    "image": "/images/blog/hatha-yoga.webp",
+    "alt": "How to Notice Progress in Yoga Without Comparing Yourself"
   }
 ]
