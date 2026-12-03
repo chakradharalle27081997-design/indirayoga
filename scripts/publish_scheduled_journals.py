@@ -33,7 +33,7 @@ def write_preview_index(entries):
             f'<h2>{title}</h2><p>{excerpt}</p>'
             f'<a href="{preview_url}" target="_blank" rel="noopener">Preview journal ↗</a></article>'
         )
-    cards_html = "\\n".join(cards) or '<p>No journals are currently queued.</p>'
+    cards_html = "\n".join(cards) or '<p>No journals are currently queued.</p>'
     page = """<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow"><title>NaviraYoga | Journal Preview Queue</title>
