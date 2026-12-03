@@ -129,6 +129,7 @@ def main():
     BLOG_INDEX.write_text(index, encoding="utf-8")
     SITEMAP.write_text(sitemap, encoding="utf-8")
     MANIFEST.write_text(json.dumps(pending, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    write_preview_index(pending)
     print(f"Published {len(published)} journal(s); {len(pending)} remain queued.")
 
 if __name__ == "__main__":
