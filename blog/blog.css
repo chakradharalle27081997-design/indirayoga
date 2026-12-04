@@ -546,3 +546,157 @@ footer{padding-top:48px}
 .journal-card .journal-art img{width:100%;aspect-ratio:16/9;object-fit:cover;}
 
 .pose-guide{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:24px 0}.pose-item{background:#f3f4eb;border:1px solid #d9dfcf;border-radius:16px;padding:20px;min-width:0}.pose-item h3{margin:8px 0;font-size:1.25rem}.pose-number{display:inline-block;color:#657b51;font-weight:800;font-size:1.4rem}.pose-breath{font-weight:700;color:#53674c}.pose-mantra{border-top:1px solid #d9dfcf;padding-top:10px;font-size:.9rem;color:#526449}@media(max-width:640px){.pose-guide{grid-template-columns:1fr}}
+
+
+/* NAVIRA FEATURED PRACTICES — START */
+.featured-practices {
+  max-width: 1180px;
+  margin: 2.5rem auto 3rem;
+  padding: clamp(1.25rem, 3vw, 2.25rem);
+  background: #f5f5ef;
+  border: 1px solid #e6e8df;
+  border-radius: 22px;
+}
+.featured-practices__intro { max-width: 760px; margin: 0 auto 1.5rem; text-align: center; }
+.featured-practices__eyebrow {
+  margin: 0 0 .55rem; color: #718675; font-size: .76rem;
+  font-weight: 700; letter-spacing: .13em;
+}
+.featured-practices__intro h2 {
+  margin: 0 0 .65rem; color: #334b3c;
+  font-size: clamp(1.55rem, 3vw, 2.15rem); line-height: 1.2;
+}
+.featured-practices__intro > p:last-child { margin: 0; color: #5f6d62; line-height: 1.7; }
+.featured-practices__grid {
+  display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem;
+}
+.featured-practice-card {
+  min-width: 0; overflow: hidden; background: #fff;
+  border: 1px solid #e6e8df; border-radius: 16px;
+  box-shadow: 0 5px 18px rgba(40, 60, 45, .06);
+}
+.featured-practice-card__image-link { display: block; overflow: hidden; background: #e9eee7; }
+.featured-practice-card__image-link img {
+  display: block; width: 100%; aspect-ratio: 16 / 9;
+  object-fit: cover; transition: transform .35s ease;
+}
+.featured-practice-card__image-link:hover img { transform: scale(1.025); }
+.featured-practice-card__content { padding: 1.2rem 1.25rem 1.35rem; }
+.featured-practice-card__label {
+  margin: 0 0 .45rem; color: #8a7957; font-size: .72rem;
+  font-weight: 700; letter-spacing: .12em;
+}
+.featured-practice-card h3 { margin: 0 0 .55rem; color: #334b3c; font-size: 1.35rem; line-height: 1.3; }
+.featured-practice-card h3 a { color: inherit; text-decoration: none; }
+.featured-practice-card h3 a:hover { text-decoration: underline; text-underline-offset: 3px; }
+.featured-practice-card__content > p:not(.featured-practice-card__label) {
+  margin: 0 0 1rem; color: #59665d; line-height: 1.65;
+}
+.featured-practice-card__link {
+  display: inline-flex; align-items: center; gap: .45rem;
+  color: #42634d; font-weight: 700; text-decoration: none;
+}
+.featured-practice-card__link:hover { text-decoration: underline; text-underline-offset: 3px; }
+@media (max-width: 700px) {
+  .featured-practices { margin: 1.5rem 0 2rem; padding: 1rem; border-radius: 16px; }
+  .featured-practices__grid { grid-template-columns: 1fr; gap: 1rem; }
+  .featured-practice-card__content { padding: 1rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .featured-practice-card__image-link img { transition: none; }
+}
+/* NAVIRA FEATURED PRACTICES — END */
+
+
+/* NAVIRA COMPACT SIGNATURE PRACTICES — START */
+.featured-practices {
+  max-width: 1120px;
+  margin: 1.25rem auto 1.75rem;
+  padding: 1rem 1.15rem;
+  background: #f5f5ef;
+  border: 1px solid #e6e8df;
+  border-radius: 15px;
+}
+.featured-practices__intro {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: .75rem 1rem;
+  max-width: none;
+  margin: 0 0 .75rem;
+  text-align: left;
+}
+.featured-practices__intro .featured-practices__eyebrow {
+  margin: 0;
+  font-size: .68rem;
+}
+.featured-practices__intro h2 {
+  margin: 0;
+  font-size: clamp(1.05rem, 2vw, 1.3rem);
+  line-height: 1.25;
+}
+.featured-practices__intro > p:last-child { display: none; }
+.featured-practices__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: .85rem;
+}
+.featured-practice-card {
+  display: grid;
+  grid-template-columns: minmax(105px, 34%) minmax(0, 1fr);
+  align-items: center;
+  min-width: 0;
+  overflow: hidden;
+  border-radius: 11px;
+  box-shadow: none;
+}
+.featured-practice-card__image-link {
+  height: 100%;
+  min-height: 104px;
+}
+.featured-practice-card__image-link img {
+  height: 100%;
+  min-height: 104px;
+  aspect-ratio: auto;
+  object-fit: cover;
+}
+.featured-practice-card__content {
+  min-width: 0;
+  padding: .7rem .8rem;
+}
+.featured-practice-card__label {
+  margin: 0 0 .2rem;
+  font-size: .63rem;
+}
+.featured-practice-card h3 {
+  margin: 0 0 .35rem;
+  font-size: .98rem;
+  line-height: 1.25;
+}
+.featured-practice-card__content > p:not(.featured-practice-card__label) { display: none; }
+.featured-practice-card__link { font-size: .78rem; }
+@media (max-width: 720px) {
+  .featured-practices {
+    margin: 1rem .85rem 1.4rem;
+    padding: .85rem;
+  }
+  .featured-practices__intro {
+    display: block;
+    margin-bottom: .65rem;
+  }
+  .featured-practices__intro h2 { margin-top: .2rem; }
+  .featured-practices__grid {
+    grid-template-columns: 1fr;
+    gap: .65rem;
+  }
+  .featured-practice-card { grid-template-columns: 112px minmax(0, 1fr); }
+  .featured-practice-card__image-link,
+  .featured-practice-card__image-link img { min-height: 96px; }
+}
+@media (max-width: 390px) {
+  .featured-practice-card { grid-template-columns: 96px minmax(0, 1fr); }
+  .featured-practice-card__content { padding: .6rem; }
+  .featured-practice-card h3 { font-size: .9rem; }
+  .featured-practice-card__link { font-size: .72rem; }
+}
+/* NAVIRA COMPACT SIGNATURE PRACTICES — END */

@@ -1,0 +1,74 @@
+/* Navira Chandra Namaskar — article-specific styles */
+
+.nc-article-layout .navira-chandra-article {
+  max-width: 850px;
+}
+
+.navira-chandra-article .dek {
+  color: #718675;
+  font-size: 1.15rem;
+}
+
+.navira-chandra-article .nc-hero {
+  margin: 1.5rem 0 2rem;
+  overflow: hidden;
+  border-radius: 18px;
+}
+
+.navira-chandra-article .nc-hero img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: 18px;
+}
+
+.navira-chandra-article .nc-pose-card {
+  margin: 1.5rem 0;
+  padding: clamp(1rem, 3vw, 1.5rem);
+  background: #f7f5ef;
+  border: 1px solid #e5e5dc;
+  border-radius: 16px;
+}
+
+.navira-chandra-article .nc-pose-card h3 {
+  color: #334b3c;
+  margin-top: 0;
+}
+
+.navira-chandra-article .nc-pose-card img {
+  display: block;
+  width: 100%;
+  max-width: 560px;
+  height: auto;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  margin: 1rem auto;
+  border-radius: 12px;
+}
+
+.navira-chandra-article .nc-breath {
+  color: #334b3c;
+  font-weight: 700;
+}
+
+.navira-chandra-article .nc-notice {
+  margin: 2rem 0;
+  padding: 1rem 1.25rem;
+  background: #f7f5ef;
+  border-left: 4px solid #b79a62;
+  border-radius: 0 12px 12px 0;
+}
+
+@media (max-width: 600px) {
+  .navira-chandra-article .nc-pose-card {
+    padding: 1rem;
+    margin: 1rem 0;
+  }
+
+  .navira-chandra-article .nc-hero,
+  .navira-chandra-article .nc-hero img {
+    border-radius: 12px;
+  }
+}
