@@ -700,3 +700,8 @@ footer{padding-top:48px}
   .featured-practice-card__link { font-size: .72rem; }
 }
 /* NAVIRA COMPACT SIGNATURE PRACTICES — END */
+
+/* Journal homepage return link */
+.journal-home-button{display:inline-flex;align-items:center;justify-content:center;margin-top:22px;padding:12px 22px;border:1px solid #35452e65;border-radius:999px;background:#fffefa;color:var(--olive);font-size:.82rem;font-weight:800;text-decoration:none;transition:background .2s,color .2s,transform .2s}
+.journal-home-button:hover{background:var(--olive);color:#fff;transform:translateY(-2px)}
+.journal-home-button:focus-visible{outline:3px solid var(--gold);outline-offset:4px}
